@@ -516,6 +516,15 @@ footer {
   }
 }
 
+
+/* FEATURED COMMERCIAL PRODUCT */
+.commercial-card { border-top: 4px solid var(--gold); padding: 32px; }
+.commercial-card h4 { font-size: clamp(23px, 3vw, 32px); }
+.commercial-card .project-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 8px 30px; font-size: 14px; }
+.commercial-card .product-price { color: var(--navy); font-size: 25px; font-weight: 700; margin-top: 18px; }
+.commercial-card .product-price span { font-size: 13px; font-weight: 400; color: var(--muted); }
+@media(max-width:650px) { .commercial-card { padding: 22px; } }
+
 </style>
 </head>
 
@@ -532,6 +541,7 @@ footer {
   <div>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
+    <a href="#product">Product</a>
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
@@ -568,6 +578,8 @@ footer {
   <a class="btn" href="#projects">
     Explore My Work
   </a>
+
+  <a class="btn btn-outline" href="#product">View My Published Product</a>
 
   <a class="btn btn-outline" href="#contact">
     Get In Touch
@@ -686,6 +698,32 @@ footer {
 
   </div>
 
+</section>
+
+<!-- FEATURED COMMERCIAL PRODUCT -->
+<section id="product">
+  <div class="section-label">INDEPENDENT PRODUCT DEVELOPMENT</div>
+  <h3>Featured Commercial Product</h3>
+  <article class="project-card commercial-card">
+    <small>AI AGENT SKILL · PROJECT ANALYTICS</small>
+    <h4>Project Pulse AI – Project Monitoring &amp; BOQ Analytics</h4>
+    <div class="live-status">PUBLISHED ON AGENSI</div>
+    <p style="margin-top:15px;">An independently developed Python-powered analytics skill that transforms project monitoring spreadsheets into structured insights and Excel reports. Designed for project managers, infrastructure teams and monitoring professionals.</p>
+    <ul class="project-features">
+      <li>Analyse Excel and CSV project datasets</li>
+      <li>Track physical and financial progress</li>
+      <li>Monitor Bill of Quantities (BOQ) achievement</li>
+      <li>Identify performance gaps using Red-Amber-Green indicators</li>
+      <li>Generate exploratory three-month progress forecasts</li>
+      <li>Automate structured Excel reporting</li>
+    </ul>
+    <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>openpyxl</span><span>AI Agent Skills</span><span>Project Analytics</span></div>
+    <div class="product-price">$19 <span>· Launch price · One-time purchase</span></div>
+    <div class="project-links">
+      <a class="project-btn" href="https://www.agensi.io/skills/project-pulse-ai-project-monitoring-boq-analytics" target="_blank" rel="noopener noreferrer">View Product on Agensi &#8599;</a>
+    </div>
+    <div class="project-status">Uses buyer-provided datasets. Forecasts are exploratory, not guaranteed completion dates.</div>
+  </article>
 </section>
 
 <!-- FEATURED PROJECTS -->
